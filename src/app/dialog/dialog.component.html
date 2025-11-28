@@ -1,0 +1,54 @@
+<!-- Formulario Añadir -->
+<h1 mat-dialog-title>Formulario Para Añadir Empleados</h1>
+<div mat-dialog-content>
+    <form [formGroup]="DashForm">
+        <mat-form-field appearance="outline">
+            <mat-label>Nombre De La Persona</mat-label>
+            <input formControlName="Nombre" matInput placeholder="Nombre De La Persona">
+        </mat-form-field>
+    
+        <mat-form-field appearance="outline">
+            <mat-label>Apellido De La Persona</mat-label>
+            <input formControlName="Apellido" matInput placeholder="Apellido De La Persona">
+        </mat-form-field>
+    
+        <mat-form-field appearance="outline">
+            <mat-label>Tipo De Tarjeta</mat-label>
+            <mat-select formControlName="TipoDeTarjeta" placeholder="Tipo De Tarjeta">
+                <mat-option value="Crédito">Crédito</mat-option>
+                <mat-option value="Débito">Débito</mat-option>
+            </mat-select>
+        </mat-form-field>
+    
+        <mat-form-field appearance="outline">
+            <mat-label>Fecha De Ingreso</mat-label>
+            <input formControlName="FechaDeNacimiento" matInput [matDatepicker]="picker">
+            <mat-hint>MM/DD/YYYY</mat-hint>
+            <mat-datepicker-toggle matIconSuffix [for]="picker"></mat-datepicker-toggle>
+            <mat-datepicker #picker></mat-datepicker>
+        </mat-form-field>
+    
+        <label for="">
+            <h1>Gerentes</h1></label>
+        <mat-radio-group formControlName="Empleados" class="example-radio-group">
+            <mat-radio-button class="example-radio-button" *ngFor="let Empleados of ListaEmpleados" [value]="Empleados">
+                {{Empleados}}
+            </mat-radio-button>
+        </mat-radio-group>
+    
+        <mat-form-field appearance="outline">
+            <mat-label>Salario</mat-label>
+            <input formControlName="Monto" matInput type="number" placeholder="Colones ₡">
+        </mat-form-field>
+    
+        <mat-form-field appearance="outline">
+            <mat-label>Comentarios</mat-label>
+            <textarea formControlName="Comentarios" matInput></textarea>
+        </mat-form-field>
+    </form>
+</div>
+
+<div mat-dialog-action [align]="'end'"> <!-- Centramos los botones a la derecha -->
+    <button mat-raised-button color="warn" mat-dialog-close>Cerrar</button> 
+    <button style="margin-left: 8px;" mat-raised-button color="primary" (click)="addProduct()">{{actionBtn}}</button>    <!-- Agregamos los botones y los separamos por medio de un margin 8px -->
+</div>

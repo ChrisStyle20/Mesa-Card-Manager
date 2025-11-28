@@ -1,0 +1,38 @@
+{
+  "productList": [
+    {
+      "Nombre": "Alejandro",
+      "Apellido": "Perez",
+      "TipoDeTarjeta": "Débito",
+      "FechaDeNacimiento": "2023-08-16T06:00:00.000Z",
+      "Empleados": "Jostin Gonzalez",
+      "Monto": 0,
+      "Comentarios": "Deudor\n",
+      "id": 1
+    },
+    {
+      "Nombre": "Alejandro",
+      "Apellido": "Costa Rica",
+      "TipoDeTarjeta": "Débito",
+      "FechaDeNacimiento": "2023-08-24T06:00:00.000Z",
+      "Empleados": "Christian Salazar",
+      "Monto": 5,
+      "Comentarios": "Costa Rica",
+      "id": 2
+    },
+    {
+      "Nombre": "Alfred",
+      "Apellido": "Perez",
+      "TipoDeTarjeta": "Débito",
+      "FechaDeNacimiento": "2023-08-16T06:00:00.000Z",
+      "Empleados": "Jostin Gonzalez",
+      "Monto": 0,
+      "Comentarios": "Deudor\n",
+      "id": 3
+    }
+    
+  ],
+  "profile": {
+    "name": "typicode"
+  }
+}
